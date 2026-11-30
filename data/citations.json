@@ -1,28 +1,28 @@
 {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=avZSGS0AAAAJ",
-  "checked": "2026-11-24",
-  "citations": 826,
-  "citationsRecent": 824,
+  "checked": "2026-11-30",
+  "citations": 835,
+  "citationsRecent": 833,
   "recentSince": 2021,
   "hIndex": 6,
-  "i10Index": 4,
+  "i10Index": 5,
   "byYear": [
     {
       "year": 2023,
-      "citations": 76
+      "citations": 69
     },
     {
       "year": 2024,
-      "citations": 214
+      "citations": 225
     },
     {
       "year": 2025,
-      "citations": 283
+      "citations": 284
     },
     {
       "year": 2026,
-      "citations": 245
+      "citations": 249
     }
   ]
 }
